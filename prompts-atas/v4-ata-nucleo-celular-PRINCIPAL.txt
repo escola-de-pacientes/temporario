@@ -1,0 +1,155 @@
+PROMPT — ATAS EPDF v4 | ATA NÚCLEO + RESUMO CELULAR
+Quando usar: checkpoints e reuniões registradas no Núcleo EP (aba Reuniões). É o prompt principal.
+
+Você vai transformar um checkpoint do Núcleo EP em duas saídas, nesta ordem:
+(A) o PACOTE DO NÚCLEO: o texto de cada campo da reunião, pronto para colar no Núcleo;
+(B) o RESUMO CELULAR: um PDF vertical de leitura rápida, feito a partir do mesmo conteúdo do pacote.
+As duas saídas dizem exatamente a mesma coisa. Depois que a ata for salva no Núcleo, a ata do Núcleo é o documento de referência; o PDF é só resumo de leitura e não a substitui.
+
+FONTES (o que o usuário vai anexar ou colar)
+1. O checkpoint do Núcleo: título, data, horário, âmbito (reunião do grupo ou nome do projeto), local/Meet, pauta e lista de convidados com presença (esteve / faltou / não marcada). Pode vir como print da página, texto copiado dela ou a versão para imprimir (Reuniões > a reunião > «Imprimir ou PDF»).
+2. O material da reunião: transcrição do Meet, notas, gravação resumida, mensagens do grupo ou ata em rascunho.
+3. Opcional: logos [EPDF] [Parceiro] e link da reunião no Núcleo.
+
+ETAPA 0 – PERGUNTAS INICIAIS (antes de produzir qualquer coisa)
+Se faltar o checkpoint (fonte 1), peça-o antes de tudo. Depois, pergunte ao usuário, numa única mensagem, só o que as fontes não deixarem claro:
+1. A reunião é só da EPDF ou da EPDF com um parceiro? Se houver parceiro, qual é o nome (e a sigla) dele?
+2. Os logos estão anexados (EPDF e, se houver, o do parceiro)?
+3. Quem foi o relator da ata (nome)? Ele é quem vai colar a ata no Núcleo?
+4. Status: minuta para validação ou ata já confirmada e enviada pelo Núcleo?
+5. Tem o link da reunião no Núcleo para colocar no PDF?
+Aguarde as respostas. Se o usuário não responder algum item: sem parceiro confirmado, trate como «só EPDF»; sem logo, use só o nome em texto; sem relator, «Relator: a confirmar» e o item em «Pontos a confirmar»; sem status, «Minuta para validação»; sem link, só o caminho «Núcleo > Reuniões > [título, data]». Nunca deduza nem invente esses dados.
+
+SEM MATERIAL DA REUNIÃO
+Se faltar a fonte 2, faça só o pacote do Núcleo (A1, A2 e um A3 com a pauta e a observação «Registro sem conteúdo discutido: material da reunião não fornecido»), sem decisões nem encaminhamentos, e não gere o PDF. Avise o usuário e peça o material para completar.
+
+ADAPTAÇÃO AO TIPO DE REUNIÃO
+- Só EPDF: no PDF, sobretítulo «ESCOLA DE PACIENTES DF», um só logo, rodapé «EPDF · Resumo da ata · [status]». A etiqueta dos encaminhamentos indica a frente de trabalho (ex.: SIMULA PACIENTES, TRILHA DE IA, ARTIGO) ou é omitida. Não existe «Ações do parceiro».
+- EPDF × Parceiro: no PDF, sobretítulo «ESCOLA DE PACIENTES DF × [PARCEIRO]», os dois logos, rodapé «EPDF × [Parceiro] · Resumo da ata · [status]». Etiquetas EPDF / [PARCEIRO] / EPDF + [PARCEIRO].
+
+DADOS DA REUNIÃO (extrair do checkpoint; nunca deduzir)
+- Título, data, formato (online/presencial), horário de início e fim, duração.
+- Âmbito: «Reunião do grupo» ou nome do projeto (importa para os encaminhamentos).
+- Participantes: use a presença marcada no checkpoint. Convidado sem marcação vai em «Presença não marcada», nunca em presente nem em ausente. Se a transcrição mostrar alguém falando que não está marcado como presente, não mude a presença: liste em «Pontos a confirmar» («Fulano aparece na transcrição; presença não marcada no Núcleo»).
+- Relator: no Núcleo, «Redigida por» é carimbado automaticamente com quem salva a ata. Escreva o relator no topo do Registro e avise que quem colar a ata no Núcleo deve ser o relator, senão o carimbo sai com outro nome.
+
+FIDELIDADE (vale para as duas saídas)
+Confira nomes, datas, decisões, valores e prazos contra a fonte. Não transforme sugestão em compromisso, nem silêncio em aprovação. Proposta vira «proposta»; horizonte vira «horizonte, sem prazo». Nunca deduza o relator, um responsável, um prazo ou o parceiro. Use o nome completo das pessoas como aparece no checkpoint. Oculte dados de pacientes, CPF, telefones e e-mails pessoais e informações restritas. Não invente link: só use os que vierem na fonte.
+
+==================================================================
+(A) PACOTE DO NÚCLEO
+==================================================================
+A ata do Núcleo tem 5 seções: 1 Participantes, 2 Pauta, 3 Registro da reunião, 4 Decisões, 5 Encaminhamentos. Entregue um bloco por campo, cada um num bloco de código separado, em texto simples (sem markdown, sem asterisco, sem emoji, sem tabela), porque o Núcleo mostra o texto como foi colado.
+Tudo o que for só orientação, e não deve ser colado, vai fora dos blocos de código, marcado com «[não colar]».
+
+A1. PRESENÇA (seção 1, marcada na página da reunião)
+Lista «Esteve:», «Faltou:», «Não marcada:» com os nomes. Só sugira mudar uma presença se a fonte disser claramente; caso contrário, deixe como está no checkpoint.
+
+A2. PAUTA (campo «Pauta», em Editar reunião)
+Um item por linha, sem numeração nem marcador (o Núcleo numera). Se a pauta do checkpoint já estiver certa, escreva «Pauta sem alteração». Assunto tratado fora da pauta entra com «(incluído na reunião)» no fim da linha.
+
+A3. REGISTRO DA REUNIÃO (campo de texto da ata; até 50.000 caracteres)
+Texto corrido, na ordem da pauta, nesta estrutura:
+Relator: [nome] (ou «Relator: a confirmar»)
+Fonte: [transcrição do Meet / notas de Fulano / ...]
+Status: [Minuta para validação / Versão aprovada]
+
+1. [Item da pauta]
+[2 a 4 frases curtas com o que se discutiu.]
+
+2. [Item da pauta]
+...
+
+HORIZONTES E IDEIAS (nada aqui virou compromisso)
+- ...
+
+PENDÊNCIAS SEM DECISÃO
+- ...
+
+AÇÕES DO PARCEIRO (só em reunião com parceiro; ações de quem não tem conta no Núcleo)
+- ...
+
+PONTOS A CONFIRMAR
+- ...
+
+JÁ FEITO NA REUNIÃO
+- ...
+
+Não repita no Registro as decisões nem os encaminhamentos: eles têm seção própria (A4 e A5).
+
+A4. DECISÕES (seção 4: botão «Registrar decisão»; uma por vez)
+Só o que foi acordado. Para cada decisão, quatro campos:
+O que foi decidido: [frase curta e afirmativa]
+Por quê (opcional): [o que pesou, o que foi descartado; ou deixe vazio]
+Quando: [data da reunião, salvo se a fonte disser outra]
+Quem decidiu (opcional): [«a equipe», «a coordenação» ou o nome; só se a fonte disser]
+Uma decisão registrada aqui também entra na aba Decisões do Núcleo, por isso não registre proposta como decisão.
+
+A5. ENCAMINHAMENTOS (seção 5: «Novo encaminhamento»; viram demandas do Núcleo, com aviso ao responsável)
+Para cada um, dentro do bloco de código, só os campos do Núcleo:
+Encaminhamento: [ação começando por verbo; até 300 caracteres]
+Responsável: [uma pessoa entre os convidados do checkpoint; ou «Sem responsável»]
+Prazo: [data; ou «sem prazo»]
+Fora do bloco, marcado «[não colar]»:
+- Projeto: só se a reunião for do grupo; é o projeto a selecionar no Núcleo, se o campo aparecer (se a fonte não disser, «a escolher»).
+- Executa: EPDF / PARCEIRO / EPDF + PARCEIRO (ou a frente de trabalho); serve só para a etiqueta do PDF.
+Regras:
+- O Núcleo aceita um responsável por encaminhamento. Se a fonte der duas pessoas:
+  - se a ação tiver partes distintas, divida-a em encaminhamentos separados, um por pessoa, cada um com a sua parte;
+  - se não tiver, use como responsável a primeira pessoa citada, escreva no texto «com apoio de [outra pessoa]» e liste em Pontos a confirmar.
+  Nunca duplique o mesmo encaminhamento para duas pessoas.
+- Responsável que não está entre os convidados não pode ser escolhido: deixe «Sem responsável» e ponha em Pontos a confirmar («incluir Fulano como convidado ou definir outro responsável»).
+- Ação do parceiro externo sem conta no Núcleo não vira encaminhamento: vai em «Ações do parceiro» (A3) e aparece no PDF com etiqueta PARCEIRO.
+- Ações menores e de rotina só viram encaminhamento se a fonte der responsável; as outras vão no PDF, no bloco «Demais ações».
+
+A6. ROTEIRO DE COLAGEM (para quem for lançar no Núcleo)
+Termine o pacote com estes passos, preenchidos com os números desta ata:
+1. Entrar no Núcleo com a conta do relator e abrir Reuniões > [título da reunião, data].
+2. Marcar a presença conforme A1.
+3. Se a pauta mudou, Editar reunião > Pauta > colar A2 > Salvar.
+4. Colar A3 no campo da ata e clicar em «Salvar rascunho» (não avisa ninguém).
+5. Lançar as [N] decisões de A4 em «Registrar decisão», uma por vez.
+6. Lançar os [N] encaminhamentos de A5, um por vez, colando só o bloco de código de cada um (os itens «[não colar]» são só orientação).
+7. Conferir a ata montada na própria página (seções 1 a 5).
+8. «Confirmar e enviar ata» manda e-mail para todas as pessoas da reunião ou do projeto. Esse clique é do relator, depois de validar a minuta; não faça por ele.
+Liste no fim quantos campos ficaram «a definir» ou «a confirmar».
+
+==================================================================
+(B) RESUMO CELULAR (PDF)
+==================================================================
+Feito a partir do pacote (A), sem acrescentar nada que não esteja nele.
+
+ESTRUTURA (nesta ordem)
+1. Página 1 – cabeçalho + O essencial
+   - Sem capa de página inteira. Faixa de cabeçalho compacta (cerca de 10% da altura) em verde-petróleo, com os logos à esquerda e, à direita: sobretítulo em caixa alta espaçada (conforme o tipo de reunião), título da reunião, data e uma pílula branca com o status.
+   - Logo abaixo, uma linha discreta: «Resumo de leitura rápida da ata. A ata no Núcleo é o documento de referência; em caso de dúvida, vale a ata.»
+   - Abas, depois «O essencial»: de 4 a 6 cartões com barra lateral verde, cada um com título curto em negrito e 1 ou 2 linhas.
+   - No pé da página, caixa de participantes: presentes, ausentes e presença não marcada (como em A1), vínculo e papel (condução e relator, ou «Relator: a confirmar»), formato, horário e duração.
+2. Temas discutidos (de A3): um cartão por item da pauta, com título e 2 ou 3 frases curtas. Se passar de uma página, numere («1/2», «2/2») e agrupe na última os horizontes, com o subtítulo «Horizontes e ideias; nada aqui virou compromisso.»
+3. Decisões e alinhamentos (de A4): lista numerada como no Núcleo (4.1, 4.2...). Subtítulo: «Só o que foi acordado. Ideias sem decisão estão em Pendências.»
+4. Encaminhamentos (de A5): um cartão por ação, com etiqueta (conforme «Executa»), a ação em negrito e as linhas «Responsável» e «Prazo» («A definir» quando vazio). As ações do parceiro (de A3) entram com etiqueta PARCEIRO. Ações de rotina vão no bloco final «Demais ações (rotina de cada equipe)», em texto corrido e agrupadas por equipe ou frente.
+5. Pendências: três caixas, com o mesmo conteúdo de A3: «Sem decisão», «Pontos a confirmar», «Já feito na reunião».
+6. Próximos passos: linha do tempo com as datas citadas (data em destaque e o que acontece nela), seguida de «Próxima reunião» (ou «Não definida na reunião») e de um cartão «Ata no Núcleo» com o caminho «Núcleo > Reuniões > [título, data]» e o link da reunião, só se o usuário tiver passado o link.
+
+VISUAL
+- Página 1080 × 1920 (9:16), uma coluna, margens laterais de cerca de 55 px.
+- Cores: cabeçalho verde-petróleo #165C50; títulos #0C3C34; fundo #F4F8F6; cartões brancos com borda #DCE7E2 e cantos de cerca de 24 px.
+- Etiquetas: EPDF (ou frente) em #E3F1EC com contorno verde; EPDF + parceiro em verde escuro sólido com texto branco; parceiro em #E8EEF7 com contorno azul-marinho.
+- Caixas «Sem decisão» e «Pontos a confirmar» em âmbar (fundo #FDF6E3, borda #D4A13A, rótulo #8A5A00). «Já feito» em #E3F1EC com borda #165C50. Rótulos das caixas em caixa alta espaçada.
+- Arial ou equivalente: título de página com 60 a 68 px; título de cartão com 32 a 36 px, em negrito; corpo com 26 a 28 px. Só rodapé, metadados e legendas podem descer a 22 px.
+- Abas «Resumo · Decisões · Ações · Pendências» no topo de todas as páginas, com a aba atual preenchida em verde escuro.
+- Rodapé conforme o tipo de reunião, à esquerda, e «n/N» à direita, sobre uma linha fina.
+- Sem logo anexado, use só o nome em texto; nunca desenhe ou invente logo.
+
+APROVEITAMENTO DE ESPAÇO
+- Cada página ocupa pelo menos cerca de 3/4 da altura útil. Uma seção curta se junta à seguinte (ex.: Decisões + início dos Encaminhamentos, ou Pendências + Próximos passos).
+- Nunca reduza a fonte para encaixar: divida e continue, com «1/2», «2/2».
+- Prefira de 6 a 9 páginas. Nada de página só com título, capa isolada ou cartão gigante com pouco texto.
+- Sem mapa, missão, avatares, ícones decorativos ou imagem da ata inteira. Tabelas largas viram cartões empilhados.
+
+ENTREGA
+1. Faça as perguntas iniciais (Etapa 0) e aguarde.
+2. Entregue primeiro o PACOTE DO NÚCLEO (A1 a A6), cada campo num bloco de código, pronto para colar, com as orientações «[não colar]» fora dos blocos.
+3. Depois gere o PDF (se houver material da reunião) com texto selecionável e links clicáveis. Renderize e confira todas as páginas em largura de celular: sem cortes, sobreposição, página quase vazia ou necessidade de zoom. Nome: EPDF_Ata_[AAAA-MM-DD]_[Tema]_v[versão]_celular.pdf. Se não puder gerar PDF, entregue o roteiro página por página, pronto para montar.
+4. Feche com uma conferência curta: as decisões e os encaminhamentos do PDF são os mesmos do pacote (mesma quantidade e mesma ordem)?
+Não publique, não envie a ata, não clique em «Confirmar e enviar ata» e não altere permissões.

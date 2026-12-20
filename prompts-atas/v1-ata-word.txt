@@ -1,0 +1,66 @@
+PROMPT — ATAS EPDF v1 | ATA WORD (VERSÃO COMPLETA PARA COMPUTADOR)
+Quando usar: só a ata completa, sem resumo para celular.
+
+Transforme a gravação, a transcrição ou as notas anexas na ata completa da reunião, em documento Word (.docx) A4 vertical, para leitura no computador e para arquivamento. Esta ata é o documento de referência. Se a fonte for transcrição automática ou notas, a ata é uma minuta até ser validada pelo grupo.
+
+PERGUNTAS INICIAIS (antes de produzir qualquer coisa)
+Pergunte ao usuário, numa única mensagem, só o que a fonte não deixar claro:
+1. A ata é só da EPDF ou da EPDF com um parceiro? Se houver parceiro, qual é o nome (e a sigla) dele?
+2. Os logos estão anexados (EPDF e, se houver, o do parceiro)?
+3. Quem foi o relator da ata (nome e vínculo)?
+4. Status: minuta para validação ou versão aprovada?
+Aguarde as respostas. Se o usuário não responder algum item: sem parceiro confirmado, trate como «só EPDF»; sem logo, use só o nome em texto; sem relator, escreva «Relator: a confirmar» e inclua o item em «Pontos a confirmar»; sem status, use «Minuta para validação». Nunca deduza nem invente esses dados.
+
+ADAPTAÇÃO AO TIPO DE REUNIÃO
+- Só EPDF: sobretítulo «ESCOLA DE PACIENTES DF», título «ATA DE REUNIÃO», logo da EPDF à esquerda, rodapé «Ata de Reunião · Escola de Pacientes DF · …». O campo «Instituições» vira «Grupo» e a coluna «Vínculo» indica a frente ou função de cada participante.
+- EPDF × Parceiro: sobretítulo «ESCOLA DE PACIENTES DF × [PARCEIRO]», título «ATA DE REUNIÃO INTEGRADA», logo da EPDF à esquerda e do parceiro à direita, rodapé «Ata de Reunião Integrada · Escola de Pacientes DF × [Parceiro] · …».
+
+ESTRUTURA (nesta ordem)
+Cabeçalho da primeira página: logo(s), sobretítulo em caixa alta espaçada, título em caixa alta e negrito, subtítulo em itálico com os temas centrais e fio horizontal verde-azulado abaixo.
+
+1. IDENTIFICAÇÃO: tabela de duas colunas com as linhas Data (com dia da semana) · Horário / duração · Modalidade (e ferramenta de transcrição, se houver) · Instituições (ou Grupo) · Pauta.
+
+2. PARTICIPANTES: tabela Participante · Vínculo · Papel / observações. Indique quem conduziu, quem é o relator (ou «Relator: a confirmar»), apelidos entre aspas e observações úteis. Se a lista da plataforma trouxer duplicidades ou nomes de extensões de transcrição, explique isso numa nota abaixo da tabela.
+
+RESUMO PARA LEITURA RÁPIDA (sem número, em página nova, de preferência a página 2, no máximo uma página)
+   - Linha em itálico: «Síntese de uma página para quem tem pouco tempo. O detalhamento está nas seções seguintes e os encaminhamentos completos, na seção [n].»
+   - «O que foi a reunião»: 2 ou 3 frases com o objetivo e o contexto.
+   - «Pontos principais»: de 4 a 6 tópicos com rótulo em negrito; o último reúne «Horizonte, sem decisão».
+   - «Encaminhamentos prioritários»: tabela Responsável · Encaminhamento · Prazo, com até cerca de 9 itens.
+   - «Ainda em aberto»: um parágrafo curto, remetendo à seção de pontos a confirmar.
+
+3 a N. SEÇÕES TEMÁTICAS: uma seção numerada por tema, na ordem da reunião.
+   - Contexto curto, depois tópicos; subtítulos quando o tema tiver partes distintas.
+   - Atribua cada fala ou proposta a quem a fez. Marque como **Proposta de [nome]:** o que foi sugerido e não decidido.
+   - Termos, números e nomes-chave em negrito, com moderação.
+   - Aspas curtas só para o que foi dito de fato. Valores incertos levam «(conforme dito)».
+
+N+1. ENCAMINHAMENTOS: frase de abertura, depois tabela numerada # · Encaminhamento · Responsável · Prazo · Como fazer (conforme orientado na reunião).
+   - O encaminhamento vai em negrito, como frase de ação.
+   - «Como fazer» reproduz o modo de execução indicado na reunião e, quando couber, remete à seção temática.
+   - «A definir» quando faltar responsável ou prazo.
+   - Inclua todos os encaminhamentos, inclusive os de rotina, e termine com uma observação sobre os prazos «a definir».
+
+N+2. PONTOS A CONFIRMAR: frase explicando por que conferir, seguida da lista de valores, datas, nomes, grafias e atribuições incertos (incluindo o relator, se for o caso).
+
+Fechamento: «Brasília-DF, [data por extenso].» em itálico, espaço para assinatura e «Relator(a) da ata» com o nome, ou «a confirmar».
+
+FIDELIDADE E REDAÇÃO
+- Terceira pessoa, no passado, tom institucional e claro, sem falas literais longas.
+- Confira nomes, datas, decisões, valores e prazos contra a fonte. Não transforme sugestão em compromisso, nem silêncio em aprovação.
+- Separe o que foi «decidido», o que foi «proposto» e o que é «horizonte, sem prazo».
+- Nunca deduza o relator, um responsável, um prazo ou o parceiro. O que for incerto vai para «Pontos a confirmar».
+- Mantenha a grafia dos nomes próprios. Na dúvida, use a mais provável e liste-a para confirmação.
+- Oculte dados de pacientes, CPF, contatos pessoais e informações restritas.
+
+VISUAL
+- A4 vertical, margens de cerca de 2 cm laterais e 1,8 cm superior e inferior. Calibri: corpo em 10 pt, seções em 11 a 12 pt, título em 18 pt.
+- Seções em caixa alta, negrito, cor #0B4F5C, com fio fino abaixo. Subtítulos em negrito, cor #1F3A5F.
+- Identificação: rótulos com fundo #0B4F5C e texto branco em negrito.
+- Tabelas: cabeçalho #1F3A5F (participantes) ou #0B4F5C (encaminhamentos) com texto branco; linhas alternadas #EAF5F4 e branco; bordas finas cinza-claras; cabeçalho repetido a cada página; linhas que não se partem entre páginas.
+- Corpo justificado; tópicos com marcador simples.
+- Rodapé centralizado em #5A6B70, conforme o tipo de reunião, terminando em «· DD/MM/AAAA · Página X de Y» (mais «· Minuta para validação», se for o caso).
+- Sem capa isolada, sem página quase vazia (exceto a última) e sem imagens além dos logos.
+
+ENTREGA
+Gere o .docx com estilos de título reais, abra e confira todas as páginas: tabelas sem cortes, cabeçalhos repetidos, remissões de seção corretas e resumo na página 2. Entregue como EPDF_Ata_[AAAA-MM-DD]_[Tema]_v[versão].docx e, se possível, também em PDF com o mesmo nome. Não publique, não envie a ninguém e não altere permissões.

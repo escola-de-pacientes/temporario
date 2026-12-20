@@ -1,0 +1,53 @@
+PROMPT — ATAS EPDF v2 | RESUMO CELULAR
+Quando usar: a ata já existe (Word, PDF ou Núcleo) e falta só o resumo de leitura para celular.
+
+Transforme a ata, a transcrição ou as notas anexas em um PDF vertical de leitura rápida no celular, sem precisar de zoom. Se houver ata oficial, ela continua sendo o documento de referência: esta versão é um resumo de leitura e não a substitui. Se a fonte for só notas ou transcrição, use o status «Minuta para validação»; se for ata aprovada, «Versão aprovada».
+
+PERGUNTAS INICIAIS (antes de produzir qualquer coisa)
+Pergunte ao usuário, numa única mensagem, só o que a fonte não deixar claro:
+1. O resumo é só da EPDF ou da EPDF com um parceiro? Se houver parceiro, qual é o nome (e a sigla) dele?
+2. Os logos estão anexados (EPDF e, se houver, o do parceiro)?
+3. Quem foi o relator da ata (nome e vínculo)?
+4. Existe ata integral? Qual é o nome do arquivo ou o link, e o público terá acesso a ela?
+Aguarde as respostas. Se o usuário não responder algum item: sem parceiro confirmado, trate como «só EPDF»; sem logo, use só o nome em texto; sem relator, escreva «Relator: a confirmar»; sem ata integral, omita o cartão «Ata integral». Nunca deduza nem invente esses dados.
+
+ADAPTAÇÃO AO TIPO DE REUNIÃO
+- Só EPDF: sobretítulo «ESCOLA DE PACIENTES DF», um só logo, rodapé «EPDF · Resumo da ata · [status]». Nos encaminhamentos, a etiqueta indica a frente de trabalho (ex.: SIMULA PACIENTES, TRILHA DE IA, ARTIGO) ou é omitida.
+- EPDF × Parceiro: sobretítulo «ESCOLA DE PACIENTES DF × [PARCEIRO]», os dois logos, rodapé «EPDF × [Parceiro] · Resumo da ata · [status]». Etiquetas EPDF / [PARCEIRO] / EPDF + [PARCEIRO].
+
+ESTRUTURA (nesta ordem)
+1. Página 1 – cabeçalho + O essencial
+   - Sem capa de página inteira. Faixa de cabeçalho compacta (cerca de 10% da altura) em verde-petróleo, com os logos à esquerda e, à direita: sobretítulo em caixa alta espaçada, título da reunião, data e uma pílula branca com o status.
+   - Logo abaixo, uma linha discreta: «Resumo de leitura rápida da ata. A ata completa é o documento de referência; em caso de dúvida, vale a ata.»
+   - Abas, depois «O essencial»: de 4 a 6 cartões com barra lateral verde, cada um com título curto em negrito e 1 ou 2 linhas.
+   - No pé da página, caixa de participantes (número, nomes, vínculo e papel: condução e relator, ou «Relator: a confirmar»), formato, horário e duração.
+2. Temas discutidos: um cartão por tema, com título e 2 ou 3 frases curtas. Se passar de uma página, numere («1/2», «2/2») e agrupe na última os horizontes, com o subtítulo «Horizontes e ideias; nada aqui virou compromisso.»
+3. Decisões e alinhamentos: lista numerada, só com o que foi acordado. Subtítulo: «Só o que foi acordado. Ideias sem decisão estão em Pendências.»
+4. Encaminhamentos: um cartão por ação principal, com etiqueta, ação em negrito e as linhas «Responsável» e «Prazo» («A definir» quando vazio). Ações de rotina vão no bloco final «Demais ações (rotina de cada equipe)», em texto corrido e agrupadas por equipe ou frente.
+5. Pendências: três caixas.
+   - «Sem decisão».
+   - «Pontos a confirmar», citando a seção da ata quando houver; inclui o relator, se não estiver registrado.
+   - «Já feito na reunião».
+6. Próximos passos: linha do tempo com as datas citadas, depois «Próxima reunião» (ou «Não definida na reunião») e cartão «Ata integral» com o nome do arquivo e link clicável, se houver e se o público tiver acesso.
+
+FIDELIDADE
+Confira nomes, datas, decisões, valores e prazos contra a fonte. Não transforme sugestão em compromisso, nem silêncio em aprovação. Proposta vira «proposta»; horizonte vira «horizonte, sem prazo». Nunca deduza o relator, um responsável, um prazo ou o parceiro. Não invente link. Oculte dados de pacientes, CPF, contatos pessoais e informações restritas.
+
+VISUAL
+- Página 1080 × 1920 (9:16), uma coluna, margens laterais de cerca de 55 px.
+- Cores: cabeçalho verde-petróleo #165C50; títulos #0C3C34; fundo #F4F8F6; cartões brancos com borda #DCE7E2 e cantos de cerca de 24 px.
+- Etiquetas: EPDF (ou frente) em #E3F1EC com contorno verde; EPDF + parceiro em verde escuro sólido com texto branco; parceiro em #E8EEF7 com contorno azul-marinho.
+- Caixas «Sem decisão» e «Pontos a confirmar» em âmbar (fundo #FDF6E3, borda #D4A13A, rótulo #8A5A00). «Já feito» em #E3F1EC com borda #165C50. Rótulos das caixas em caixa alta espaçada.
+- Arial ou equivalente: título de página com 60 a 68 px; título de cartão com 32 a 36 px, em negrito; corpo com 26 a 28 px. Só rodapé, metadados e legendas podem descer a 22 px.
+- Abas «Resumo · Decisões · Ações · Pendências» no topo de todas as páginas, com a aba atual preenchida em verde escuro.
+- Rodapé conforme o tipo de reunião, à esquerda, e «n/N» à direita, sobre uma linha fina.
+- Sem logo anexado, use só o nome em texto; nunca desenhe ou invente logo.
+
+APROVEITAMENTO DE ESPAÇO
+- Cada página ocupa pelo menos cerca de 3/4 da altura útil; uma seção curta se junta à seguinte.
+- Nunca reduza a fonte para encaixar: divida e continue, com «1/2», «2/2».
+- Prefira de 6 a 9 páginas. Nada de página só com título, capa isolada ou cartão gigante com pouco texto.
+- Sem mapa, missão, avatares, ícones decorativos ou imagem da ata inteira. Tabelas largas viram cartões empilhados.
+
+ENTREGA
+Gere o PDF com texto selecionável e links clicáveis. Renderize e confira todas as páginas em largura de celular: sem cortes, sobreposição, página quase vazia ou necessidade de zoom. Entregue como EPDF_Ata_[AAAA-MM-DD]_[Tema]_v[versão]_celular.pdf. Se não puder gerar PDF, entregue o roteiro página por página, pronto para montar. Não publique, não envie a ninguém e não altere permissões.

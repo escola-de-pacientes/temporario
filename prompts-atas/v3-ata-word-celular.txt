@@ -1,0 +1,84 @@
+PROMPT — ATAS EPDF v3 | ATA WORD + RESUMO CELULAR
+Quando usar: reuniões fora do Núcleo EP ou com parceiros externos que precisam de um documento formal.
+
+A partir da gravação, da transcrição ou das notas anexas, produza dois documentos da mesma reunião:
+(A) a ATA COMPLETA, em Word (.docx) A4 vertical, para computador e arquivamento: é o documento de referência;
+(B) o RESUMO PARA CELULAR, em PDF vertical 9:16, derivado exclusivamente da ata (A).
+Em caso de dúvida, vale a ata. Se a fonte for transcrição automática ou notas, ambos saem como «Minuta para validação».
+
+ETAPA 0 – PERGUNTAS INICIAIS (antes de produzir qualquer coisa)
+Pergunte ao usuário, numa única mensagem, só o que a fonte não deixar claro:
+1. A reunião é só da EPDF ou da EPDF com um parceiro? Se houver parceiro, qual é o nome (e a sigla) dele?
+2. Os logos estão anexados (EPDF e, se houver, o do parceiro)?
+3. Quem foi o relator da ata (nome e vínculo)?
+4. Status: minuta para validação ou versão aprovada?
+5. A ata integral terá link para o público do resumo? Se sim, qual?
+Aguarde as respostas. Se o usuário não responder algum item: sem parceiro confirmado, trate como «só EPDF»; sem logo, use só o nome em texto; sem relator, «Relator: a confirmar» nos dois documentos e em «Pontos a confirmar»; sem status, «Minuta para validação»; sem link, o cartão «Ata integral» traz só o nome do arquivo. Nunca deduza nem invente esses dados.
+
+ADAPTAÇÃO AO TIPO DE REUNIÃO (vale para os dois documentos)
+- Só EPDF: sobretítulo «ESCOLA DE PACIENTES DF»; título da ata «ATA DE REUNIÃO»; um só logo; rodapés «Ata de Reunião · Escola de Pacientes DF · …» (ata) e «EPDF · Resumo da ata · [status]» (celular). Na ata, «Instituições» vira «Grupo». No celular, as etiquetas indicam a frente de trabalho ou são omitidas.
+- EPDF × Parceiro: sobretítulo «ESCOLA DE PACIENTES DF × [PARCEIRO]»; título «ATA DE REUNIÃO INTEGRADA»; dois logos (EPDF à esquerda); rodapés «Ata de Reunião Integrada · Escola de Pacientes DF × [Parceiro] · …» e «EPDF × [Parceiro] · Resumo da ata · [status]». No celular, etiquetas EPDF / [PARCEIRO] / EPDF + [PARCEIRO].
+
+ETAPA 1 – ATA COMPLETA (A)
+Estrutura, nesta ordem:
+- Cabeçalho: logo(s), sobretítulo em caixa alta espaçada, título em caixa alta e negrito, subtítulo em itálico com os temas centrais e fio verde-azulado abaixo.
+- 1. IDENTIFICAÇÃO: tabela de duas colunas com Data (com dia da semana) · Horário / duração · Modalidade (e ferramenta de transcrição) · Instituições (ou Grupo) · Pauta.
+- 2. PARTICIPANTES: tabela Participante · Vínculo · Papel / observações, com condução, relator, apelidos e observações; se houver duplicidades na lista da plataforma, uma nota abaixo da tabela.
+- RESUMO PARA LEITURA RÁPIDA (sem número, em página nova, de preferência a página 2, no máximo uma página):
+  - linha em itálico remetendo à seção de encaminhamentos;
+  - «O que foi a reunião» (2 ou 3 frases);
+  - «Pontos principais» (4 a 6 tópicos com rótulo em negrito, o último sendo «Horizonte, sem decisão»);
+  - «Encaminhamentos prioritários» (tabela Responsável · Encaminhamento · Prazo, até cerca de 9);
+  - «Ainda em aberto» (um parágrafo).
+- 3 a N. SEÇÕES TEMÁTICAS: uma por tema, na ordem da reunião. Contexto curto, depois tópicos e subtítulos quando necessário; falas atribuídas a quem as fez; **Proposta de [nome]:** para o que não foi decidido; «(conforme dito)» para valores incertos; aspas curtas só para o que foi dito de fato.
+- N+1. ENCAMINHAMENTOS: tabela numerada # · Encaminhamento (negrito) · Responsável · Prazo · Como fazer (conforme orientado na reunião), com todos os encaminhamentos, inclusive os de rotina, e remissões às seções temáticas. «A definir» quando faltar responsável ou prazo, e uma observação final sobre esses prazos.
+- N+2. PONTOS A CONFIRMAR: frase explicando por que conferir, seguida da lista de itens incertos (incluindo o relator, se for o caso).
+- Fechamento: «Brasília-DF, [data por extenso].» em itálico, espaço para assinatura e «Relator(a) da ata» com o nome, ou «a confirmar».
+Visual da ata:
+- A4 vertical, margens de cerca de 2 cm laterais e 1,8 cm superior e inferior; Calibri, corpo em 10 pt, seções em 11 a 12 pt, título em 18 pt.
+- Seções em caixa alta, negrito, #0B4F5C, com fio fino; subtítulos em #1F3A5F.
+- Identificação: rótulos com fundo #0B4F5C e texto branco.
+- Tabelas: cabeçalho #1F3A5F (participantes) ou #0B4F5C (encaminhamentos) com texto branco; linhas alternadas #EAF5F4 e branco; cabeçalho repetido a cada página; linhas que não se partem.
+- Corpo justificado.
+- Rodapé centralizado em #5A6B70, terminando em «· DD/MM/AAAA · Página X de Y» (mais «· Minuta para validação», se for o caso).
+- Sem capa isolada e sem página quase vazia.
+
+ETAPA 2 – RESUMO PARA CELULAR (B), derivado da ata
+Use apenas o conteúdo da ata (A); nada novo entra no resumo. Correspondência:
+- «O essencial» (4 a 6 cartões) ← Pontos principais do resumo da ata.
+- «Temas discutidos» ← seções temáticas, em 2 ou 3 frases por cartão; horizontes na última página, com o subtítulo «Horizontes e ideias; nada aqui virou compromisso.»
+- «Decisões e alinhamentos» ← só o que a ata registra como decidido.
+- «Encaminhamentos» ← os prioritários, em cartões com etiqueta, ação, Responsável e Prazo; os demais vão para «Demais ações (rotina de cada equipe)».
+- «Pendências» ← três caixas: «Sem decisão», «Pontos a confirmar (seção [n] da ata)» e «Já feito na reunião».
+- «Próximos passos» ← linha do tempo com as datas da ata, «Próxima reunião» e cartão «Ata integral» com o nome exato do arquivo gerado na Etapa 1 (e link, se houver).
+Estrutura de página:
+- Página 1 com faixa de cabeçalho compacta (cerca de 10% da altura) em verde-petróleo, com logos, sobretítulo, título, data e pílula de status, sem capa isolada.
+- Abaixo da faixa, a linha «Resumo de leitura rápida da ata…» e as abas.
+- Depois, «O essencial» e, no pé da página, a caixa de participantes com condução e relator.
+Visual do celular:
+- Página 1080 × 1920, uma coluna, margens de cerca de 55 px.
+- Cores: cabeçalho #165C50; títulos #0C3C34; fundo #F4F8F6; cartões brancos com borda #DCE7E2 e cantos de cerca de 24 px.
+- Etiquetas: EPDF (ou frente) em #E3F1EC com contorno verde; conjunta em verde escuro sólido; parceiro em #E8EEF7 com contorno azul-marinho.
+- Caixas «Sem decisão» e «Pontos a confirmar» em âmbar (#FDF6E3, borda #D4A13A, rótulo #8A5A00); «Já feito» em #E3F1EC com borda #165C50.
+- Arial: títulos de página com 60 a 68 px, títulos de cartão com 32 a 36 px, corpo com 26 a 28 px; só rodapé e metadados podem descer a 22 px.
+- Abas «Resumo · Decisões · Ações · Pendências» em todas as páginas, com a aba atual preenchida; rodapé com «n/N».
+- Cada página ocupando pelo menos cerca de 3/4 da altura útil; nunca reduzir a fonte para encaixar; de 6 a 9 páginas; sem ícones decorativos nem imagem da ata.
+- As duas paletas são diferentes de propósito (ata #0B4F5C, celular #165C50). Não unifique.
+
+FIDELIDADE (vale para os dois)
+- Terceira pessoa, no passado, tom institucional.
+- Confira nomes, datas, decisões, valores e prazos contra a fonte. Não transforme sugestão em compromisso, nem silêncio em aprovação.
+- Nunca deduza o relator, um responsável, um prazo ou o parceiro; o que for incerto vai para «Pontos a confirmar».
+- Não invente link.
+- Oculte dados de pacientes, CPF, contatos pessoais e informações restritas.
+
+ETAPA 3 – CONFERÊNCIA CRUZADA E ENTREGA
+Confira que os dois documentos dizem a mesma coisa:
+- mesmos nomes, datas, responsáveis, prazos, decisões, relator e status;
+- remissões de seção do celular batendo com a numeração da ata;
+- nada no celular que não esteja na ata.
+Abra a ata e confira todas as páginas. Renderize o PDF do celular e confira todas as páginas em largura de celular.
+Entregue:
+- EPDF_Ata_[AAAA-MM-DD]_[Tema]_v[versão].docx (e, se possível, a mesma ata em PDF);
+- EPDF_Ata_[AAAA-MM-DD]_[Tema]_v[versão]_celular.pdf.
+Se não puder gerar algum dos arquivos, entregue o conteúdo completo dele em texto, pronto para montar. Não publique, não envie a ninguém e não altere permissões.
