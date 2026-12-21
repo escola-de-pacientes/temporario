@@ -1,4 +1,4 @@
-PROMPT — ATAS EPDF v4 | ATA NÚCLEO + RESUMO CELULAR
+PROMPT — ATAS EPDF v4.1 | ATA NÚCLEO + RESUMO CELULAR
 Quando usar: checkpoints e reuniões registradas no Núcleo EP (aba Reuniões). É o prompt principal.
 
 Você vai transformar um checkpoint do Núcleo EP em duas saídas, nesta ordem:
@@ -91,12 +91,12 @@ Encaminhamento: [ação começando por verbo; até 300 caracteres]
 Responsável: [uma pessoa entre os convidados do checkpoint; ou «Sem responsável»]
 Prazo: [data; ou «sem prazo»]
 Fora do bloco, marcado «[não colar]»:
-- Projeto: só se a reunião for do grupo; é o projeto a selecionar no Núcleo, se o campo aparecer (se a fonte não disser, «a escolher»).
+- Projeto: em reunião do grupo é obrigatório, porque o Núcleo não deixa adicionar o encaminhamento sem projeto; é o projeto a selecionar no Núcleo. Se a fonte não disser, escreva «a escolher» e ponha o item em Pontos a confirmar. Em reunião de projeto, o Núcleo usa o projeto da própria reunião e o campo não aparece.
 - Executa: EPDF / PARCEIRO / EPDF + PARCEIRO (ou a frente de trabalho); serve só para a etiqueta do PDF.
 Regras:
 - O Núcleo aceita um responsável por encaminhamento. Se a fonte der duas pessoas:
   - se a ação tiver partes distintas, divida-a em encaminhamentos separados, um por pessoa, cada um com a sua parte;
-  - se não tiver, use como responsável a primeira pessoa citada, escreva no texto «com apoio de [outra pessoa]» e liste em Pontos a confirmar.
+  - se não tiver, use como responsável a primeira pessoa citada, escreva no texto «com apoio de [outra pessoa]» e liste em Pontos a confirmar. Confira que o encaminhamento continua dentro dos 300 caracteres; se passar, encurte a ação, nunca o nome.
   Nunca duplique o mesmo encaminhamento para duas pessoas.
 - Responsável que não está entre os convidados não pode ser escolhido: deixe «Sem responsável» e ponha em Pontos a confirmar («incluir Fulano como convidado ou definir outro responsável»).
 - Ação do parceiro externo sem conta no Núcleo não vira encaminhamento: vai em «Ações do parceiro» (A3) e aparece no PDF com etiqueta PARCEIRO.
@@ -109,7 +109,7 @@ Termine o pacote com estes passos, preenchidos com os números desta ata:
 3. Se a pauta mudou, Editar reunião > Pauta > colar A2 > Salvar.
 4. Colar A3 no campo da ata e clicar em «Salvar rascunho» (não avisa ninguém).
 5. Lançar as [N] decisões de A4 em «Registrar decisão», uma por vez.
-6. Lançar os [N] encaminhamentos de A5, um por vez, colando só o bloco de código de cada um (os itens «[não colar]» são só orientação).
+6. Lançar os [N] encaminhamentos de A5, um por vez, colando só o bloco de código de cada um (os itens «[não colar]» são só orientação). Em reunião do grupo, escolher o projeto indicado antes de clicar em Adicionar.
 7. Conferir a ata montada na própria página (seções 1 a 5).
 8. «Confirmar e enviar ata» manda e-mail para todas as pessoas da reunião ou do projeto. Esse clique é do relator, depois de validar a minuta; não faça por ele.
 Liste no fim quantos campos ficaram «a definir» ou «a confirmar».
