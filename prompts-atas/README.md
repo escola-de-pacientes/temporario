@@ -5,7 +5,7 @@ Cada prompt funciona sozinho: abra o arquivo, copie o texto inteiro e cole no Cl
 
 ## ⭐ Prompt principal: v4.1
 
-**[`v4.1-ata-nucleo-celular-PRINCIPAL.txt`](v4.1-ata-nucleo-celular-PRINCIPAL.txt) é o prompt principal e o mais importante.**
+**[`v4.1-ata-nucleo-celular-principal.txt`](v4.1-ata-nucleo-celular-principal.txt) é o prompt principal e o mais importante.**
 Ele foi feito a partir da versão enviada por Estêvão Cubas Rolim, diretor da EPDF, e é o que deve ser usado em todos os checkpoints e reuniões registrados no Núcleo EP.
 
 As versões v1, v2 e v3 continuam válidas, cada uma para um momento específico (veja a tabela abaixo).
@@ -14,7 +14,7 @@ As versões v1, v2 e v3 continuam válidas, cada uma para um momento específico
 
 | Versão | Arquivo | Quando usar | O que entrega |
 |---|---|---|---|
-| **v4.1 ⭐** | [`v4.1-ata-nucleo-celular-PRINCIPAL.txt`](v4.1-ata-nucleo-celular-PRINCIPAL.txt) | **Checkpoints e reuniões registradas no Núcleo EP** (uso principal) | Pacote de texto para colar no Núcleo + resumo em PDF para celular |
+| **v4.1 ⭐** | [`v4.1-ata-nucleo-celular-principal.txt`](v4.1-ata-nucleo-celular-principal.txt) | **Checkpoints e reuniões registradas no Núcleo EP** (uso principal) | Pacote de texto para colar no Núcleo + resumo em PDF para celular |
 | v1 | [`v1-ata-word.txt`](v1-ata-word.txt) | Só a ata completa, sem resumo | Ata em Word (.docx) |
 | v2 | [`v2-resumo-celular.txt`](v2-resumo-celular.txt) | A ata já existe; falta o resumo para celular | Resumo em PDF para celular |
 | v3 | [`v3-ata-word-celular.txt`](v3-ata-word-celular.txt) | Reuniões fora do Núcleo ou com parceiros externos que precisam de documento formal | Ata em Word + resumo em PDF para celular |
