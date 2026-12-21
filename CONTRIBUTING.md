@@ -48,9 +48,8 @@ Exemplos de títulos:
 
 ## Regras específicas deste repositório
 
-- **Prompts de atas** (`prompts-atas/`): os textos são os aprovados pelo grupo. Para mudar um prompt, abra um pull request explicando o motivo e, se a mudança for grande, crie uma nova versão em vez de apagar a antiga. A v4 é a principal.
-- **Nomes de arquivos:** use letras minúsculas, sem acentos e com hífens no lugar de espaços (ex.: `v4-ata-nucleo-celular.txt`).
-- **Conteúdo de usos anteriores:** o repositório já foi usado antes, em agosto de 2026 (ex.: `NOTION-DESIGN-SYSTEM.md` e a branch atual). Esse conteúdo não deve ser alterado nem apagado até a direção decidir o que fazer com ele.
+- **Prompts de atas** (`prompts-atas/`): os textos são os aprovados pelo grupo. Para mudar um prompt, abra um pull request explicando o motivo e, se a mudança for grande, crie uma nova versão (ex.: v4 → v4.1); a versão anterior continua no histórico do repositório. A versão 4 (hoje v4.1) é a principal.
+- **Nomes de arquivos:** use letras minúsculas, sem acentos e com hífens no lugar de espaços (ex.: `v2-resumo-celular.txt`).
 - **Uso de IA:** mudanças preparadas com IA (Claude, ChatGPT e outras) seguem o mesmo caminho: branch, pull request e revisão humana. A IA não aprova pull requests.
 
 ## O que nunca colocar aqui

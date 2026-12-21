@@ -8,12 +8,8 @@ Repositório **de teste** da Escola de Pacientes DF (EPDF), usado para experimen
 
 | Item | O que é |
 |---|---|
-| [`prompts-atas/`](prompts-atas/) | Os quatro prompts de atas da EPDF (v1 a v4). A **v4 é a principal**. O README da pasta explica quando usar cada um. *(Entra no repositório depois da aprovação do pull request nº 1.)* |
+| [`prompts-atas/`](prompts-atas/) | Os quatro prompts de atas da EPDF (v1 a v4). A **versão 4 (hoje v4.1) é a principal**. O README da pasta explica quando usar cada um. *(Entra no repositório depois da aprovação do pull request nº 1.)* |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Como propor mudanças neste repositório. |
-
-### Conteúdo de um uso anterior do repositório
-
-Este repositório já tinha sido usado antes, em agosto de 2026, para outra finalidade. O arquivo `NOTION-DESIGN-SYSTEM.md` e a branch atual (`claude/notion-design-analysis-knekcn`) vêm desse momento anterior e **não fazem parte da organização atual**. A origem desse conteúdo ainda está sendo avaliada pela direção e pela coordenação; até lá, ele permanece como está.
 
 ## Como contribuir
 
